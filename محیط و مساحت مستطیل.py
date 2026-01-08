@@ -1,0 +1,5 @@
+a = float(input("enter the length"))
+b = float(input("enter the width"))
+enviroment = (a*2 + b*2)
+area = (a * b)
+print(enviroment , area)
